@@ -1,0 +1,28 @@
+# global
+node_modules/
+.pnpm-store/
+**/.DS_Store
+*.log
+
+# env / secrets
+.env
+*.env.local
+packages/**/.env
+packages/**/.env.local
+
+# build outputs
+dist/
+build/
+packages/**/dist/
+packages/**/build/
+packages/**/.vite/
+packages/**/.cache/
+packages/**/.turbo/
+
+# Hardhat artifacts
+packages/contracts/cache/
+packages/contracts/artifacts/
+
+# keep runtime addresses file tracked!
+# (ÍÅ ³ãíîğóºìî deploy-addresses.json)
+# packages/contracts/deploy-addresses.json

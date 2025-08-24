@@ -1,0 +1,22 @@
+{
+"name": "@zama-dca/contracts",
+"version": "1.0.0",
+"private": true,
+"type": "commonjs",
+"scripts": {
+"clean": "hardhat clean",
+"compile": "hardhat compile",
+"test": "hardhat test",
+"deploy:mockusdc": "hardhat run scripts/deploy-mockusdc.cjs --network sepolia",
+"deploy:batcher": "hardhat run scripts/deploy-batcher.cjs --network sepolia",
+"mint": "hardhat run scripts/mint-usdc.cjs --network sepolia",
+"smoke": "hardhat run scripts/smoke-batcher.cjs --network sepolia"
+},
+"dependencies": {
+"@nomicfoundation/hardhat-ethers": "^3.1.0",
+"dotenv": "^16.4.5",
+"ethers": "^6.15.0",
+"hardhat": "^2.26.3",
+"@openzeppelin/contracts": "^5.0.2"
+}
+}

@@ -1,0 +1,23 @@
+{
+"name": "dca-ui",
+"version": "1.0.0",
+"private": true,
+"type": "module",
+"scripts": {
+"dev": "vite",
+"build": "vite build",
+"preview": "vite preview"
+},
+"dependencies": {
+"@tanstack/react-query": "^5.56.2",
+"@wagmi/connectors": "^4.1.28",
+"react": "^18.3.1",
+"react-dom": "^18.3.1",
+"viem": "^2.21.4",
+"wagmi": "^2.12.14"
+},
+"devDependencies": {
+"@vitejs/plugin-react": "^4.3.3",
+"vite": "^5.4.8"
+}
+}
